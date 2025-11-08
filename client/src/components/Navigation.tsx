@@ -24,9 +24,9 @@ export default function Navigation() {
 
   const navItems = [
     { label: "Home", id: "hero" },
+    { label: "Products", id: "products" },
     { label: "About", id: "about" },
     { label: "Services", id: "services" },
-    { label: "Testimonials", id: "testimonials" },
     { label: "Contact", id: "contact" },
   ];
 

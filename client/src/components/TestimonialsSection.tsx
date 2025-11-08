@@ -26,10 +26,10 @@ export default function TestimonialsSection() {
   ];
 
   return (
-    <section id="testimonials" className="py-20 bg-background">
+    <section id="testimonials" className="py-20 bg-muted/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl sm:text-4xl font-bold text-center text-primary mb-12" data-testid="text-testimonials-title">
-          Testimonials
+          What Our Clients Say
         </h2>
 
         <div className="grid sm:grid-cols-2 gap-8">
