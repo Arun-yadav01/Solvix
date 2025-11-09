@@ -8,37 +8,37 @@ import wheelchairImage from "@assets/generated_images/Medical_wheelchair_product
 export default function ProductsSection() {
   const products = [
     {
-      name: "fOWBeds",
+      name: "Fowler Beds",
       image: icuBedImage,
       description: "Manual & Electric ICU beds with antimicrobial coating and rigid design for critical care.",
     },
     {
-      name: "Oxygen Concentrators",
+      name: "ICU Beds/ Electric Beds",
       image: oxygenImage,
       description: "High-performance respiratory equipment for reliable oxygen therapy.",
     },
     {
-      name: "Patient Monitors",
+      name: "Hospital Furniture",
       image: monitorImage,
       description: "Advanced monitoring systems for vital signs tracking and patient safety.",
     },
     {
-      name: "Mobility Aids",
+      name: "Wheelchair",
       image: wheelchairImage,
       description: "Wheelchairs and mobility solutions designed for comfort and independence.",
     },
     {
-      name: "Oxygen Concentrators",
+      name: "Waiting Chair",
       image: oxygenImage,
       description: "High-performance respiratory equipment for reliable oxygen therapy.",
     },
     {
-      name: "Patient Monitors",
+      name: "Strature",
       image: monitorImage,
       description: "Advanced monitoring systems for vital signs tracking and patient safety.",
     },
     {
-      name: "Mobility Aids",
+      name: "Bunk Beds",
       image: wheelchairImage,
       description: "Wheelchairs and mobility solutions designed for comfort and independence.",
     },
