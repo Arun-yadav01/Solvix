@@ -13,7 +13,7 @@ export default function ProductsSection() {
       description: "Manual & Electric ICU beds with antimicrobial coating and rigid design for critical care.",
     },
     {
-      name: "Oxygen Concentrators",
+      name: "Oxygen Concentrator",
       image: oxygenImage,
       description: "High-performance respiratory equipment for reliable oxygen therapy.",
     },
