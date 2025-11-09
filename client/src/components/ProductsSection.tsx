@@ -8,12 +8,27 @@ import wheelchairImage from "@assets/generated_images/Medical_wheelchair_product
 export default function ProductsSection() {
   const products = [
     {
-      name: "ICU Beds",
+      name: "fOWBeds",
       image: icuBedImage,
       description: "Manual & Electric ICU beds with antimicrobial coating and rigid design for critical care.",
     },
     {
-      name: "Oxygen Concentrator",
+      name: "Oxygen Concentrators",
+      image: oxygenImage,
+      description: "High-performance respiratory equipment for reliable oxygen therapy.",
+    },
+    {
+      name: "Patient Monitors",
+      image: monitorImage,
+      description: "Advanced monitoring systems for vital signs tracking and patient safety.",
+    },
+    {
+      name: "Mobility Aids",
+      image: wheelchairImage,
+      description: "Wheelchairs and mobility solutions designed for comfort and independence.",
+    },
+    {
+      name: "Oxygen Concentrators",
       image: oxygenImage,
       description: "High-performance respiratory equipment for reliable oxygen therapy.",
     },
